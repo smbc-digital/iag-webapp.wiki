@@ -1,14 +1,6 @@
 
 ## Caching overview
 
-Cache Times are split into the following values
-
-| Name   | Time (Seconds)| Time(Minutes)
-|---|---|---|
-| Short   | 900   | 15  | 
-| Medium   |1800   | 30  | 
-| Long   |3600   | 120  |  
-
 Cache being specified allows the cache headers to be set (this is usually viewable in the network tab of developer tools) e.g.
 
 `Cache-Control:public,max-age=1800`
@@ -40,8 +32,11 @@ CDNs can also be pat attention to other parts of requests and cache separately b
 
 Between 40-50% of traffic to Stockport.gov.uk is served from the Cloudfront
 
+### In Application
 
+For performance reasons or to prevent the loading/requesting of the same data repeatedly, developers my choose to cache specific parts of pages or collections of data between requests.
 
+For example, rendering the footer of the website causes requests to be made to contentful, so that the footer and social media links can be added. These change very rarely and as such could be cached for a very long time. This is done by caching the footer component individually, so that even if a user is requesting and un-cached page, the shared footer portion is likely still being retrieved from a longer running in application cache.
 
 ## For developers
 
@@ -63,3 +58,19 @@ Note the use of the Cache constant StockportWebapp.Constants.Cache. The common v
 
 3. In application code - It's also possible to cache/persist small chunks of data on controller or service level code (akthough there are not any current examples of this!)
 
+## Cache Times
+
+Cache Times are split into the following values
+
+| Name   | Time (Seconds)| Time(Minutes)
+|---|---|---|
+| Short   | 900   | 15  | 
+| Medium   |1800   | 30  | 
+| Long   |3600   | 120  |  
+
+| Page/Component/Data   | Cache Scheme  | Headers/In Application   |
+|---|---|---|
+| Homepage  | Medium  | Headers  |
+| Footer  | Custom Config - 1440 minutes/24 Hours  | In Application  |
+|   |   |   |
+|   |   |   |
