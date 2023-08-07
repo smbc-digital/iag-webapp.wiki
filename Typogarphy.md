@@ -24,7 +24,7 @@ SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/sto
 
 ## Mixins
 
-When building components the above are made available as [SASS mixins](https://sass-lang.com/documentation/at-rules/mixin/). Mixins cans be used to add typographical styling to semantically named components e.g. 
+When building components the above are made available as [SASS mixins](https://sass-lang.com/documentation/at-rules/mixin/). Mixins cans be used to add typographical styling to semantically named components. For example the below should result in the `<h2>` or any heading having the typographical styling associated with the h-l mixin. 
 
 ```
 .section {
@@ -34,3 +34,8 @@ When building components the above are made available as [SASS mixins](https://s
 }
 ```
 
+```
+<h2 class="section__title">
+ Title Goes Here
+</h2>
+```
