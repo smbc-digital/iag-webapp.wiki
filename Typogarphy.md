@@ -1,7 +1,10 @@
 As part of the new Stockport.gov.uk site there is a reference typographical scale.
 
+SASS for this scale can be found in 
 
-.h-xl : Heading eXtra Large, Desktop : 3rem 48px 1.041666667; Mobile: 2rem 32px 1.09375
+## CSS Classes
+
+**.h-xl** : Heading eXtra Large, Desktop : 3rem 48px 1.041666667; Mobile: 2rem 32px 1.09375
 
 **.h-l **: Heading Large, Desktop : 2.25rem 36px 1.11111111; Mobile: 1.75rem 28px 1.25
 
@@ -18,3 +21,5 @@ As part of the new Stockport.gov.uk site there is a reference typographical scal
 **.body **: Desktop : 1.1875rem 19px 1.5; Mobile: 1.1875rem 19px 1.5; This is the base text size the website used by default it should be used for everyday paragraph/body text where there is no reason for it to be bigger
 
 **.body--small** : Desktop : 1rem 16px 1.5; Mobile: 1rem 16px 1.5;  This is small paragraph text to used sparingly when text needs to be de-emphasised.
+
+## Mixins
