@@ -27,8 +27,12 @@ SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/sto
 When building components the above are made available as [SASS mixins](https://sass-lang.com/documentation/at-rules/mixin/). Mixins cans be used to add typographical styling to semantically named components e.g. 
 
 `.section {
+
     &__title {
+
         @include h-l;
+
     }
+
 }`
 
