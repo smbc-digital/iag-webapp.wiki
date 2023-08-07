@@ -26,7 +26,7 @@ Browser cache will keep a copy of visited pages, it will/should also cache asset
 If required browser cache can usually be cleared by pressing `ctrl+F5`, failing that clearing browsing data will help.
 
 ### Cloudfront/CDN (Content Delivery Network)
-(CDNs)[https://www.cloudflare.com/en-gb/learning/cdn/what-is-a-cdn/] are a distributed cache servers, usually they are geographically local to users (so content could be cached for UK users but not for those in the US). As with browser cache the CDN will obey the cache header. The benefit of using a CDN is that multiple users can be served from the same cache.
+[CDNs](https://www.cloudflare.com/en-gb/learning/cdn/what-is-a-cdn/) are a distributed cache servers, usually they are geographically local to users (so content could be cached for UK users but not for those in the US). As with browser cache the CDN will obey the cache header. The benefit of using a CDN is that multiple users can be served from the same cache.
 
 CDN Cache can be manually invalidated using the relevant "Lambda" pipeline in CI.
 
