@@ -2,6 +2,7 @@ As part of the new Stockport.gov.uk site there is a reference typographical scal
 
 SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/stockportgov/modules/_typogrpahy.scss`
 
+
 ## CSS Classes
 
 **.h-xl** Heading eXtra Large, Desktop : 3rem 48px 1.041666667; Mobile: 2rem 32px 1.09375
