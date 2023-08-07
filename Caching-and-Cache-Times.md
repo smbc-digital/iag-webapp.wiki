@@ -12,6 +12,18 @@ Caching helps out website in a number of ways
 
 Caching can potentially happening in a number of places, and all these different caching options work together to reduce the load on our application and improve performance for users.
 
+## Problems with caching
+
+The very purpose of cache is to prevent hits on the application, the generation of new pages. When pages are being updated regularly, updates are urgent or page contain an element of "timeliness" this can result odd effects. For example a news article may be slow to update or their humanised last updated time may appear stuck.
+
+The above is expected behaviour but can be a bit confusing for less aware users. To mitigate this we need to carefully consider/document our cache times especially in areas of the site with high frequency of updates.
+
+### Cache busting
+
+As per the below it's possible to bust/invalidate caches either through browser controls or pipeline that clear CDN caches. It's less easy/obvious how we would deal with in app caching issues. For example, how is the footer cache cleared?
+
+## Types of caching
+
 ### Browser
 Browser cache will keep a copy of visited pages, it will/should also cache assets required to render the page such as images, CSS and javascript. Pages rendered from browser cache have no impact on our infrastructure.
 
