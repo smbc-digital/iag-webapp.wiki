@@ -64,9 +64,9 @@ Note the use of the Cache constant StockportWebapp.Constants.Cache. The common v
 `[ResponseCache(Location = ResponseCacheLocation.Any, Duration = Cache.Medium)]`~
 
 2. In views (for smaller where there is far less content turnover)
-    <distributed-cache name=footer expires-after=@TimeSpan.FromMinutes(ApplicationConfiguration.GetFooterCache(BusinessId.ToString())) enabled=true>
+    `<distributed-cache name=footer expires-after=@TimeSpan.FromMinutes(ApplicationConfiguration.GetFooterCache(BusinessId.ToString())) enabled=true>
         @await Component.InvokeAsync("Footer")
-    </distributed-cache>
+    </distributed-cache>`
 
 3. In application code - It's also possible to cache/persist small chunks of data on controller or service level code (akthough there are not any current examples of this!)
 
