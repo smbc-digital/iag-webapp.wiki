@@ -8,32 +8,16 @@ SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/sto
 | Class  | Desktop size, px size, line-height | Mobile | Description/Usage |
 |---|---|---|---|
 | **.h-xl** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading eXtra Large |
-| **.h-l** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading Large |
-| **.h-ml** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading Medium Large |
-| **.h-m** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading Medium |
-| **.h-s** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading Small |
-| **.h-xs** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading eXtra Small |
-| **.lead** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Lead paragraph text this should be used to emphasise body text that is generally not a header |
-| **.body** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Base text size the website used by default it should be used for everyday paragraph/body text where there is no reason for it to be bigger |
-| **.body-small** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Small paragraph text to used sparingly when text needs to be de-emphasised |
+| **.h-l** | 2.25rem 36px 1.11111111 | 1.75rem 28px 1.25 | Heading Large |
+| **.h-ml** | 1.65rem 26.4px 1.5 | 1.35rem 21.6px 1.3 | Heading Medium Large |
+| **.h-m** | 1.5rem 24px 1.25 | 1.1875rem 19px 1.5 | Heading Medium |
+| **.h-s** | 1.3rem 20.8px 1.45 | 1.1875rem 19px 1.5 | Heading Small |
+| **.h-xs** | 1.1875rem 19px 1.5 | 1.1875rem 19px 1.5 | Heading eXtra Small |
+| **.lead** | 1.5rem 24px 1.3 | 1.35rem 21.6px 1.3 | Lead paragraph text this should be used to emphasise body text that is generally not a header |
+| **.body** | 1.1875rem 19px 1.5 | 1.1875rem 19px 1.5 | Base text size the website used by default it should be used for everyday paragraph/body text where there is no reason for it to be bigger |
+| **.body-small** | 1rem 16px 1.5 |  1rem 16px 1.5 | Small paragraph text to used sparingly when text needs to be de-emphasised |
 
-
-
- , Desktop : 2.25rem 36px 1.11111111; Mobile: 1.75rem 28px 1.25
-
-**.h-ml ** heading Medium Large, Desktop : 1.65rem 26.4px 1.5; Mobile: 1.35rem 21.6px 1.3
-
-**.h-m ** heading Medium, Desktop : 1.5rem 24px 1.25; Mobile: 1.1875rem 19px 1.5
-
-**.h-s ** heading Small, Desktop : 1.3rem 20.8px 1.45; Mobile: 1.1875rem 19px 1.5
-
-**.h-xs ** heading eXtra Small, Desktop : 1.1875rem 48px 1.5; Mobile: 1.1875rem 19px 1.5
-
-**.lead ** Desktop : 1.5rem 24px 1.3; Mobile: 1.35rem 21.6px 1.3, 
-
-**.body ** Desktop : 1.1875rem 19px 1.5; Mobile: 1.1875rem 19px 1.5; 
-
-**.body--small** : Desktop : 1rem 16px 1.5; Mobile: 1rem 16px 1.5;  
+NOTE: h-* styles are generally presented with a bold font-weight, Lead, body and body-small are presented with a normal font-weight.
 
 ## Mixins
 
