@@ -5,8 +5,8 @@ SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/sto
 
 ## CSS Classes
 
-| Class  | Desktop (size, px size, line-height) | Mobile (size, px size, line-height) | Description/Usage |
-|---|---|---|
+| Class  | Desktop size, px size, line-height | Mobile | Description/Usage |
+|---|---|---|---|
 | **.h-xl** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading eXtra Large |
 
 
