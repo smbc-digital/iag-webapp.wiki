@@ -38,7 +38,7 @@ The cloud front cache does not sit in front of the "origin" URL of the website.
 
 **Note** 
 
-With any pages that are providing a personalised server, we need to careful that pages are not cached in CDNs.
+With any pages that are providing a personalised service, we need to careful thaesepages are not cached in CDNs.
 
 CDNs can be configured to cache based on other values in a request, such as cookies, business ID  or other header values (for example the presence of the "alerts" cookie will result in a separate cache) - this needs to be configured separately in the CDN.
 
