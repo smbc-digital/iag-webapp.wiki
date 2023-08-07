@@ -28,7 +28,7 @@ The cloud front cache does not sit in front of the "origin" URL of the website.
 
 With any pages that are providing a personalised server, we need to careful that pages are not cached in CDNs.
 
-CDNs can also be pat attention to other parts of requests and cache separately based on those value (for example the presence of the "alerts" cookie will result in a separate cache) - this needs to be configured separately in the CDN
+CDNs can be configured to cache based on other values in a request, such as cookies, business ID  or other header values (for example the presence of the "alerts" cookie will result in a separate cache) - this needs to be configured separately in the CDN.
 
 Between 40-50% of traffic to Stockport.gov.uk is served from the Cloudfront
 
