@@ -8,7 +8,7 @@ SASS for this scale can be found in `src/StockportWebApp/wwwroot/assets/sass/sto
 | Class  | Desktop size, px size, line-height | Mobile | Description/Usage |
 |---|---|---|---|
 | **.h-xl** | 3rem 48px 1.041666667 | 2rem 32px 1.09375 | Heading eXtra Large |
-| **.h-l** | 2.25rem 36px 1.11111111 | 1.75rem 28px 1.25 | Heading Large |
+| **.h-l** | 2.25rem 36px 1.11111111 | 1.5rem 28px 1.25 | Heading Large |
 | **.h-ml** | 1.65rem 26.4px 1.5 | 1.35rem 21.6px 1.3 | Heading Medium Large |
 | **.h-m** | 1.5rem 24px 1.25 | 1.1875rem 19px 1.5 | Heading Medium |
 | **.h-s** | 1.3rem 20.8px 1.45 | 1.1875rem 19px 1.5 | Heading Small |
