@@ -42,6 +42,9 @@ When building components out preffered method for applying typographical style s
 Unless overridden headings will receive the following styling by default
 
 h1 - h-xl
+
 h2 - h-l
+
 h3 - h-m
+
 h4, h5, h6 - h-s
