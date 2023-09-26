@@ -21,7 +21,7 @@ NOTE: h-* styles are generally presented with a bold font-weight, Lead, body and
 
 ## Mixins
 
-When building components the above are made available as [SASS mixins](https://sass-lang.com/documentation/at-rules/mixin/). Mixins cans be used to add typographical styling to semantically named components. For example the below should result in the `<h2>` or any heading having the typographical styling associated with the h-l mixin. 
+When building components out preffered method for applying typographical style should be to use [SASS mixins](https://sass-lang.com/documentation/at-rules/mixin/). Mixins cans be used to add typographical styling to semantically named components. For example the below should result in the `<h2>` or any heading having the typographical styling associated with the h-l mixin. 
 
 ```
 .section {
